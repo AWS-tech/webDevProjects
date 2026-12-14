@@ -1,3 +1,51 @@
+ /* Reset default margins */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ body {
+            font-family: Arial, sans-serif;
+        }
+
+ /* Main navigation container */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #222;
+            padding: 14px 24px;
+        }
+
+        /* Brand / Logo */
+        .logo {
+            color: #fff;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* Horizontal menu list */
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        /* Individual links */
+        .nav-links a {
+            color: #ddd;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        /* Hover state */
+        .nav-links a:hover {
+            background-color: #444;
+            color: #fff;
+        }
 h1{
   text-align: center;
   color:rgb(39, 42, 196)
@@ -5,9 +53,9 @@ h1{
 h1:hover{
   color:rgb(187, 66, 19);
 }
-body{
+/* body{
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-}
+} */
 #left-container{
   left: 0px;
 }
